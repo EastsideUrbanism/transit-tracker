@@ -8,7 +8,7 @@ esphome:
   name: ${name}
   friendly_name: ${friendly_name}
   name_add_mac_suffix: true
-  min_version: 2026.11.0
+  min_version: 2026.12.1
   project:
     name: "Eastside Urbanism.Transit Tracker"
     version: ${project_version}
@@ -35,8 +35,7 @@ globals:
 external_components:
   - source: github://tjhorner/esphome-custom-components@157c1c216ab296fd2cecc197728f9cbb909344d3
     components: [ serial_rpc, lis3dh, project_version ]
-  # 2026.11 compatibility fix: https://github.com/tjhorner/esphome-transit-tracker/pull/16
-  - source: github://tjhorner/esphome-transit-tracker@298d683d379d0513840591002ed84823baf64cdb
+  - source: github://tjhorner/esphome-transit-tracker@db9c1544ac020d7f941a42ff4d0fbee090559565
 
 logger:
   level: DEBUG
