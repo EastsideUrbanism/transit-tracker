@@ -35,7 +35,7 @@ globals:
 external_components:
   - source: github://tjhorner/esphome-custom-components@157c1c216ab296fd2cecc197728f9cbb909344d3
     components: [ serial_rpc, lis3dh, project_version ]
-  - source: github://tjhorner/esphome-transit-tracker@db9c1544ac020d7f941a42ff4d0fbee090559565
+  - source: github://tjhorner/esphome-transit-tracker@2b038df6927e52a3d464e36b259d304414667aa6
 
 logger:
   level: DEBUG
