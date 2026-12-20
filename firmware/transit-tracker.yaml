@@ -33,7 +33,7 @@ globals:
     restore_value: false
 
 external_components:
-  - source: github://tjhorner/esphome-custom-components@157c1c216ab296fd2cecc197728f9cbb909344d3
+  - source: github://tjhorner/esphome-custom-components@eaaa761b1cda476a0a99c8afa34d9e4eea79651b
     components: [ serial_rpc, lis3dh, project_version ]
   - source: github://tjhorner/esphome-transit-tracker@2b038df6927e52a3d464e36b259d304414667aa6
 
@@ -492,6 +492,10 @@ time:
 
 web_server:
   version: 3
+  include_internal: true
+  enable_private_network_access: true
+  allowed_origins:
+    - "*"
 
 transit_tracker:
   id: tracker
