@@ -1,6 +1,6 @@
 {
   "name": "Transit Tracker Firmware",
-  "version": "v3.3.3",
+  "version": "v3.3.4",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
@@ -13,9 +13,9 @@
         }
       ],
       "ota": {
-        "md5": "4b6296eb93cbcae7d1a991cfdc3e518b",
+        "md5": "cde3fb7abb85c41d2055868ec4909e9b",
         "path": "https://transit-tracker.eastsideurbanism.org/firmware/firmware.ota.bin",
-        "release_url": "https://github.com/EastsideUrbanism/transit-tracker/releases/tag/v3.3.3"
+        "release_url": "https://github.com/EastsideUrbanism/transit-tracker/releases/tag/v3.3.4"
       }
     }
   ]
